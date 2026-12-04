@@ -1,5 +1,5 @@
 """
-REST API Backend Server for Encrypted-Traffic Metadata Anomaly Lab.
+REST API Backend Server for Shadow Space.
 
 Provides endpoints for:
 - Authenticated Zeek connection metadata ingestion (`POST /api/ingest/zeek`)
@@ -482,5 +482,5 @@ def api_simulate_stream():
 
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", 5000))
-    print(f"[*] Starting Encrypted-Traffic Metadata Anomaly Lab Web Server on http://0.0.0.0:{port}")
+    print(f"[*] Starting Shadow Space Web Server on http://0.0.0.0:{port}")
     app.run(host="0.0.0.0", port=port, debug=False)

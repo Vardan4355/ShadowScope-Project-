@@ -1,4 +1,4 @@
-// Encrypted-Traffic Metadata Anomaly Lab - Frontend Dashboard Logic
+// Shadow Space - Frontend Dashboard Logic
 let scoreChart = null;
 let attackChart = null;
 let currentFlows = [];
@@ -160,7 +160,7 @@ async function sendDashboardPresence() {
 }
 
 async function initDashboard() {
-  logTerminal("Initializing Encrypted-Traffic Metadata Anomaly Lab (Metadata Only)...", "info");
+  logTerminal("Initializing Shadow Space (Metadata Only)...", "info");
   if (isRemoteDashboard) {
     document.getElementById("remote-control-access").classList.remove("hidden");
     setRemoteControlsEnabled(false);
