@@ -1,4 +1,4 @@
-# 🔒 Encrypted-Traffic Metadata Anomaly Lab
+# 🔒 Shadow Space
 
 > **Explainable Anomaly Detection & Telemetry Platform for Live Zeek Network Metadata and Synthetic Encrypted-Traffic Lab Datasets**
 
@@ -174,7 +174,7 @@ python3 lab_cli.py pcap --file sample.pcap --out data/pcap_flows.json
 ## 🛠 Project Architecture
 
 ```
-Encrypted-Traffic Metadata Anomaly Lab/
+Shadow Space/
 ├── app.py                   # Root Flask launcher
 ├── lab_cli.py               # Terminal CLI application
 ├── requirements.txt         # Python dependencies

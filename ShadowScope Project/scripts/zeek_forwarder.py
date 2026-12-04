@@ -3,7 +3,7 @@
 Lightweight Zeek `conn.log` JSON Forwarder.
 
 Tails a Zeek JSON connection log file on an authorized sensor host and forwards
-connection metadata records to the Encrypted-Traffic Metadata Anomaly Lab backend.
+connection metadata records to the Shadow Space backend.
 
 Uses only the Python standard library so it can run directly on minimal sensor hosts.
 Never captures or forwards packet payloads or decrypted content.
