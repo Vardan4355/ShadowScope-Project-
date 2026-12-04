@@ -17,6 +17,7 @@ import hmac
 import secrets
 import base64
 import socket
+import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import quote, urlsplit, urlunsplit
@@ -38,11 +39,13 @@ app = Flask(__name__, static_folder="../static", static_url_path="")
 STORE = TelemetryStore()
 SENSOR_CONTROLLER = ZeekSensorController()
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
+DEFAULT_CAPTURE_HISTORY_PATH = (
+    Path(tempfile.gettempdir()) / "shadow-space-capture-history.sqlite3"
+    if os.environ.get("VERCEL")
+    else PROJECT_ROOT / "data" / "capture_history.sqlite3"
+)
 CAPTURE_HISTORY = CaptureHistory(
-    os.environ.get(
-        "CAPTURE_HISTORY_PATH",
-        str(PROJECT_ROOT / "data" / "capture_history.sqlite3"),
-    )
+    os.environ.get("CAPTURE_HISTORY_PATH") or str(DEFAULT_CAPTURE_HISTORY_PATH)
 )
 
 
